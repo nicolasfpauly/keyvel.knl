@@ -39,7 +39,7 @@ Tap **Shift + Drum** and release. Blue chooses OFF, SOFT or HARD. Green and whit
 
 <img src="images/drum.png" alt="Drum velocity set to Soft, minimum 12, maximum 112 and target AMP" width="640">
 
-**Upgrading from v8** · Choke has moved to [Expression v6](https://github.com/nicolasfpauly/expression). Replace Keyvel first, then install Expression and restart. Existing v8 groups are read from their original settings. Do not run Keyvel v8 with Expression v6 because both would handle choke.
+**Upgrading from v8** · Choke has moved to [Expression v6](https://github.com/nicolasfpauly/expression.knl). Replace Keyvel first, then install Expression and restart. Existing v8 groups are read from their original settings. Do not run Keyvel v8 with Expression v6 because both would handle choke.
 
 Host previews use example settings and OG UI Rounded V5 on a 320 × 160 grid.
 
