@@ -4,7 +4,7 @@ OP-1 original · Hundekraft 3.4 beta 27 (standard) · v14
 
 ## One velocity layout for Synth and Drum
 
-Tap **Shift + Synth** or **Shift + Drum**. The velocity page opens on the first frame, before release. With Curve off, the engine and FX symbols dim along with Target. Both pages use the same four controls, the same calibration and fixed sensitivity **8**. Each slot remembers its own choices.
+Press **Shift + Synth** or **Shift + Drum**. Each slot remembers its settings. Sensitivity is fixed at 8.
 
 | Encoder | Synth | Drum |
 | --- | --- | --- |
@@ -51,7 +51,10 @@ Replace any existing keyvel.knl with v14. T1–T4 close KeyVel and go straight t
 
 These are experimental builds for the original OP-1. Keep a copy of your previous plugin before replacing it. In [Qennel](https://github.com/nicolasfpauly/Qennel), apply the selected file or files, restart and check that each one is loaded.
 
-Built with the standard Hundekraft 3.4 beta 27 SDK. No NFP firmware required. Test audio and gestures on the instrument.
+Built with the standard Hundekraft 3.4 beta 27 SDK. Test audio and gestures on the instrument.
+
+<details>
+<summary>Build and tests</summary>
 
 ## Build
 
@@ -73,6 +76,8 @@ cc -Isrc -I"$KENNEL/synth_sdk/plugins/keyvel" tests/velocity.c -o /tmp/keyvel-ve
 python3 tests/standard.py
 ```
 
+</details>
+
 ## Credits
 
-Nicolas Franck Pauly · NFP. Based on Hundekraft and pcppcp’s op1r work. Independent project for the Teenage Engineering OP-1. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Nicolas Franck Pauly. Based on Hundekraft and pcppcp’s op1r work. Independent project for the Teenage Engineering OP-1. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
