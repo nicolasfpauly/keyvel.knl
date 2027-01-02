@@ -1,8 +1,15 @@
 # KeyVel
 
+## Beta 35 review
+
+Original OP-1 · HK 3.4 beta 35 · Blackfin GCC 7.3.0. Local SDK checks only. Hardware testing pending.
+
+- [keyvel.knl](dist/keyvel.knl?raw=true) · 19,094 bytes of RAM
+
+
 Shape velocity on Synth and Drum.
 
-v17 · HK 3.4 beta 30 · OP-1 original
+v17 · HK 3.4 beta 35 · OP-1 original
 
 [Download keyvel.knl](dist/keyvel.knl?raw=true) · [Guide](https://nicolasfpauly.github.io/Qennel/knl/#keyvel)
 
